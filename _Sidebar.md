@@ -1,5 +1,20 @@
 ## 📚 Trilha .NET Backend
 
+### 🟤 Introdução
+- A Plataforma .NET
+- A linguagem C#
+
+### ⚪Fundamentos I
+
+- Tipos de Dados
+- Tipos de Referência
+- Tipos Números
+- Data e hora
+- Nullable
+- Estruturas de Controle
+- Coleções (List, Dictionary, HashSet)
+
+
 ### 🟢 Júnior
 
 #### 01. C# Moderno e .NET
