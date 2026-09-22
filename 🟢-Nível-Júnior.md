@@ -1,6 +1,6 @@
 ### 01. C# Moderno e .NET
-- Gerenciamento de memória e modelagem de tipos
 - Classes, objetos e métodos
+- Gerenciamento de memória e modelagem de tipos
 - Programação orientada a objetos
 - Records, structs e enums
 - Generics
