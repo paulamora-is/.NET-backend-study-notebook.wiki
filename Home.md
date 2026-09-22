@@ -18,7 +18,7 @@ Este repositório reúne uma trilha de estudos completa para Backend .NET, organ
 
 A proposta é documentar conceitos, decisões técnicas, exemplos de código e exercícios práticos, criando uma referência de estudo que acompanhe a evolução de um desenvolvedor Backend.
 
-**📖 Sumário**
+**📖 Conteúdos**
 
 ### 🟢 Nível Júnior
 01. C# Moderno e .NET
