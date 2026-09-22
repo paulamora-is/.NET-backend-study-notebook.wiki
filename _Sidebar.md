@@ -4,7 +4,7 @@
 
 #### 01. C# Moderno e .NET
 
-- [Classes, objetos e métodos](https://github.com/paulamora-is/.NET-backend-study-notebook/wiki/01.-Classes,-objetos-e-m%C3%A9todos)
+- [Classes, objetos e métodos](https://github.com/paulamora-is/.NET-backend-study-notebook/wiki/1.1-Classes,-objetos-e-m%C3%A9todos)
 - Gerenciamento de memória e modelagem de tipos
 - Programação orientada a objetos
 - Records, structs e enums
