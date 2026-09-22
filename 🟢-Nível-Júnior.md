@@ -1,6 +1,6 @@
 ## Sumário
 
-**01. C# Moderno e .NET**
+### 01. C# Moderno e .NET
 - Gerenciamento de memória e modelagem de tipos
 - Classes, objetos e métodos
 - Programação orientada a objetos
@@ -12,7 +12,7 @@
 - Async/Await
 - Recursos modernos do C#
 
-**02. ASP.NET Core - APIs**
+### 02. ASP.NET Core - APIs
 * HTTP e REST
 * Minimal APIs
 * Controllers
@@ -26,7 +26,7 @@
 * Scalar
 * Autenticação e autorização
 
-**03. SQL e Banco de Dados**
+### 03. SQL e Banco de Dados
 * Modelagem relacional
 * SQL
 * SELECT, JOIN e agregações
@@ -37,7 +37,7 @@
 * Transações
 * Concorrência
 
-**04. Entity Framework Core**
+### 04. Entity Framework Core
 * DbContext
 * Entities
 * Migrations
@@ -48,7 +48,7 @@
 * Performance
 * Raw SQL
 
-**05. Testes**
+### 05. Testes
 * Testes unitários
 * xUnit
 * FluentAssertions
@@ -57,7 +57,7 @@
 * Testes de integração
 * Testcontainers
 
-**06. Clean Architecture e SOLID**
+### 06. Clean Architecture e SOLID
 * SOLID
 * Clean Architecture
 * Separação de responsabilidades
@@ -67,7 +67,7 @@
 * Presentation
 * Vertical Slice Architecture
 
-**07. Git e Colaboração**
+### 07. Git e Colaboração
 * Git
 * Branches
 * Commits
@@ -76,7 +76,7 @@
 * GitHub
 * Estratégias de colaboração
 
-**08. Observabilidade - Fundamentos**
+### 08. Observabilidade - Fundamentos
 * Logs
 * Métricas
 * Traces
