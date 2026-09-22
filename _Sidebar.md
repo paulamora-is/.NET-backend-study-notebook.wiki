@@ -1,18 +1,37 @@
 ## 📚 Trilha .NET Backend
 
 ### 🟤 Introdução
-- A Plataforma .NET
-- A linguagem C#
+* O que é .NET
+* A plataforma .NET
+* Runtime, SDK e CLI
+* C# e seu papel no ecossistema .NET
+* Como funciona uma aplicação .NET
+* Projeto, solução e .csproj
+* NuGet
 
-### ⚪Fundamentos I
+### ⚪Fundamentos
 
-- Tipos de Dados
-- Tipos de Referência
-- Tipos Números
-- Data e hora
-- Nullable
-- Estruturas de Controle
-- Coleções (List, Dictionary, HashSet)
+* Variáveis e constantes
+* Tipos de dados
+* Value Types e Reference Types
+* Tipos numéricos
+* string e caracteres
+* bool
+* DateTime, DateOnly e TimeOnly
+* Nullable Types
+* Operadores
+* Conversões de tipos
+* Estruturas de controle
+* if/else
+* switch
+* for
+* foreach
+* while
+* Arrays
+* Coleções básicas
+* List<T>
+* Dictionary<TKey,TValue>
+* HashSet<T>
 
 
 ### 🟢 Júnior
@@ -21,7 +40,10 @@
 
 - [Classes, objetos e métodos](https://github.com/paulamora-is/.NET-backend-study-notebook/wiki/1.1-Classes,-objetos-e-m%C3%A9todos)
 - Gerenciamento de memória e modelagem de tipos
+- Encapsulamento
 - Programação orientada a objetos
+- Herança, abstração e polimorfismo
+- Interfaces
 - Records, structs e enums
 - Generics
 - LINQ
