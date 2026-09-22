@@ -11,9 +11,7 @@
 
 ### ⚪Fundamentos
 
-* Variáveis e constantes
-* Tipos de dados
-* Value Types e Reference Types
+* [Informações, memória e tipos de dados](https://github.com/paulamora-is/.NET-backend-study-notebook/wiki/Informa%C3%A7%C3%B5es,-mem%C3%B3ria-e-tipos-de-dados)
 * Tipos numéricos
 * string e caracteres
 * bool
