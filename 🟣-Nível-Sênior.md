@@ -26,6 +26,7 @@
 * Saga Pattern
 * Outbox Pattern
 * Idempotência
+
 ### 22. NoSQL em Escala
 * Distributed databases
 * Partitioning
