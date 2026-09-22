@@ -20,8 +20,7 @@ A proposta é documentar conceitos, decisões técnicas, exemplos de código e e
 
 **📖 Sumário**
 
-### [🟢 Nível Júnior](./🟢-Nível-Júnior)
-
+### 🟢 Nível Júnior
 01. C# Moderno e .NET
 02. ASP.NET Core - APIs
 03. SQL e Banco de Dados
@@ -32,7 +31,7 @@ A proposta é documentar conceitos, decisões técnicas, exemplos de código e e
 08. Observabilidade - Fundamentos
 
 
-### [🔵 Nível Pleno](./🔵-Nível-Pleno)
+### 🔵 Nível Pleno
 09. Performance
 10. Resiliência
 11. Mensageria - RabbitMQ
@@ -44,7 +43,7 @@ A proposta é documentar conceitos, decisões técnicas, exemplos de código e e
 17. MongoDB e NoSQL
 18. Contract Testing
 
-### [🟣 Nível Sênior](./🟣-Nível-Sênior)
+### 🟣 Nível Sênior
 19. Kubernetes e AKS
 20. SRE e Observabilidade
 21. Kafka, Saga e Outbox
@@ -53,7 +52,7 @@ A proposta é documentar conceitos, decisões técnicas, exemplos de código e e
 24. Arquitetura Distribuída
 25. Liderança Técnica e Mentoria
 
-### [🟠 Nível Especialista](./🟠-Nível-Especialista)
+### 🟠 Nível Especialista
 26. Platform Engineering e Developer Experience
 27. IA Aplicada ao Backend
 28. Arquitetura Enterprise e Estratégia
