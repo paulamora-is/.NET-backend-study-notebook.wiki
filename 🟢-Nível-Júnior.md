@@ -1,5 +1,3 @@
-## Sumário
-
 ### 01. C# Moderno e .NET
 - Gerenciamento de memória e modelagem de tipos
 - Classes, objetos e métodos
