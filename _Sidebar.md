@@ -37,7 +37,7 @@
 #### 01. C# Moderno e .NET
 
 - [Classes, objetos e métodos](https://github.com/paulamora-is/.NET-backend-study-notebook/wiki/1.1-Classes,-objetos-e-m%C3%A9todos)
-- [Stack e Heap] (https://github.com/paulamora-is/.NET-backend-study-notebook/wiki/1.2-Stack-e-Heap)
+- [Stack e Heap](https://github.com/paulamora-is/.NET-backend-study-notebook/wiki/1.2-Stack-e-Heap)
 - Encapsulamento
 - Programação orientada a objetos
 - Herança, abstração e polimorfismo
