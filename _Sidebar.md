@@ -2,14 +2,14 @@
 
 ### 🟢 Júnior
 
-- [01. C# Moderno e .NET](./01.-C%23-Moderno-e-.NET)
-- [02. ASP.NET Core - APIs](./02.-ASP.NET-Core---APIs)
-- [03. SQL e Banco de Dados](./03.-SQL-e-Banco-de-Dados)
-- [04. Entity Framework Core](./04.-Entity-Framework-Core)
-- [05. Testes](./05.-Testes)
-- [06. Clean Architecture e SOLID](./06.-Clean-Architecture-e-SOLID)
-- [07. Git e Colaboração](./07.-Git-e-Colaboração)
-- [08. Observabilidade - Fundamentos](./08.-Observabilidade---Fundamentos)
+- [01. C# Moderno e .NET](https://github.com/paulamora-is/.NET-backend-study-notebook/wiki/%F0%9F%9F%A2-N%C3%ADvel-J%C3%BAnior#01-c-moderno-e-net)
+- [02. ASP.NET Core - APIs](https://github.com/paulamora-is/.NET-backend-study-notebook/wiki/%F0%9F%9F%A2-N%C3%ADvel-J%C3%BAnior#01-c-moderno-e-net)
+- [03. SQL e Banco de Dados](https://github.com/paulamora-is/.NET-backend-study-notebook/wiki/%F0%9F%9F%A2-N%C3%ADvel-J%C3%BAnior#01-c-moderno-e-net)
+- [04. Entity Framework Core](https://github.com/paulamora-is/.NET-backend-study-notebook/wiki/%F0%9F%9F%A2-N%C3%ADvel-J%C3%BAnior#01-c-moderno-e-net)
+- [05. Testes](https://github.com/paulamora-is/.NET-backend-study-notebook/wiki/%F0%9F%9F%A2-N%C3%ADvel-J%C3%BAnior#01-c-moderno-e-net)
+- [06. Clean Architecture e SOLID](https://github.com/paulamora-is/.NET-backend-study-notebook/wiki/%F0%9F%9F%A2-N%C3%ADvel-J%C3%BAnior#01-c-moderno-e-net)
+- [07. Git e Colaboração](https://github.com/paulamora-is/.NET-backend-study-notebook/wiki/%F0%9F%9F%A2-N%C3%ADvel-J%C3%BAnior#01-c-moderno-e-net)
+- [08. Observabilidade - Fundamentos](https://github.com/paulamora-is/.NET-backend-study-notebook/wiki/%F0%9F%9F%A2-N%C3%ADvel-J%C3%BAnior#01-c-moderno-e-net)
 
 ### 🔵 Pleno
 
